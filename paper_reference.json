@@ -1,0 +1,12 @@
+{
+  "case": "curved_channel",
+  "method": "sfdnn_a",
+  "noise_seed": 2821,
+  "initialization_seed": 709,
+  "observations_sha256": "5d292b3b96715d023a92084b117ef38f3bcd586c20e0f3b862fa52f2cbe6b394",
+  "relative_l2_K": 0.016941411168893795,
+  "independent_observation_error": 0.005552298088820307,
+  "selected_domains": 6,
+  "calls": 2520,
+  "rhs": 15138
+}
