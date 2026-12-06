@@ -4,6 +4,16 @@ Recover a spatially varying permeability field from synthetic pressure and flux 
 
 ![Reference permeability, reconstruction, signed error, and optimization history for noise seed 2821](reconstruction.png)
 
+## Manuscript
+
+**SFDNN: An adjoint-guided spatial–frequency decomposition neural network for permeability inversion in Darcy flow**  
+Shaoqian Liao and Xufeng Xiao  
+College of Mathematics and Systems Science, Xinjiang University, Urumqi, China
+
+This repository accompanies the manuscript and contains its two-dimensional curved-channel example. SFDNN represents log-permeability with a global Fourier network and local corrections. A discrete Darcy adjoint uses the mismatch between predicted and measured pressure and flux to guide the placement of those corrections.
+
+The companion study develops spatial–frequency decomposition for the forward solution of multiscale PDEs. [Forward-problem code](https://github.com/Aloune404/SFDNN)
+
 ## Run the example
 
 Use Python 3.12 in a fresh virtual environment. From the repository root, run
