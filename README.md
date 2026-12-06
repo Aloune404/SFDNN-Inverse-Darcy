@@ -102,4 +102,6 @@ The companion study applies spatial–frequency decomposition to the forward sol
 
 ## Acknowledgements
 
+This work was supported by the Key Research and Development Program of Xinjiang, China (No. 2025B03027).
+
 We thank the contributors to PyTorch, NumPy, SciPy, scikit-learn and Matplotlib. Their software supports the neural parameterization, sparse forward and adjoint solves, subdomain clustering and reconstruction plots in this example.
